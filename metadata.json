@@ -1,0 +1,6 @@
+{
+  "name": "Sa Pa Ký Sự",
+  "description": "Trang web du lịch Sa Pa giới thiệu Nóc nhà Đông Dương Fansipan, điểm hoa núi Hàm Rồng, bản Cát Cát cùng lịch sử, ẩm thực vùng cao và trò chơi tương tác vui nhộn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
